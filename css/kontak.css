@@ -1,0 +1,296 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Navigasi */
+.nav-container{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    justify-content: center;
+    display: flex;
+    width: 100%;
+    height: 20vh;
+}
+.nav-container a{
+    text-decoration: none;
+    color: black;
+}
+.wrapper{
+    display: flex;
+    justify-content: space-between;
+    font-size: 20px;
+    padding: 15px;
+    width: 100%;
+    height: 50px;
+    background-color: rgba(204, 0, 255, 0.535) ;
+    box-shadow: 0 7px 15px 0 rgba(85, 8, 104, 0.535);
+    border-radius: 5px;
+    /* Sticky position */
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+}
+.nav-brand{
+    display: flex;
+    font-size: 1.3em;
+}
+.nav-menu{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.nav-menu img{
+    width: 30px;
+    height: 30px;
+    transition: transform 0.3s ease-in-out;
+}
+.nav-menu img:hover{
+    transform: scale(1.2);
+}
+.nav-menu li a:hover{
+    color: white;
+    transition: all .3s ease-in-out;
+}
+.nav-menu li{
+    list-style-type: none;
+    padding: 15px;
+}
+
+
+
+/* ISI */
+.lokasi {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+.lokasi p {
+    margin: 10px 0;
+}
+
+.info {
+    margin-top: 20px;
+}
+
+.info .address, .info .contact {
+    margin-bottom: 15px;
+}
+
+.map {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.map iframe {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.address img {
+    width: 30px;
+    height: 30px;
+}
+
+.address p {
+    margin-left: 10px;
+    display: inline-flex;
+}
+
+.contact img{
+    width: 30px;
+    height: 30px;
+}
+
+.contact a {
+    text-decoration: none;
+    color: black;
+}
+
+.contact a:hover {
+    color: blueviolet;
+    transition: all .3s ease-in-out;
+}
+
+.contact p {
+    margin-left: 10px;
+    display: inline-flex;
+}
+
+
+/* Footer */
+
+.footer{
+    justify-content: center;
+    width: 100%;
+    height: 200px;
+    margin-top: 100px;
+    display: flex;
+    background-color: rgba(204, 0, 255, 0.535);;
+    border-radius: 5px;
+}
+.logo{
+    margin-right: 50px;
+    margin-top: 50px;
+    display: inline-block;
+    width: 500px;
+}
+.logo a{
+    color: black;
+    text-decoration: none;
+}
+.namabrand{
+    margin-left: 100px;
+    margin-top: 50px;
+    margin-bottom: 5px;
+    width: 300px;
+}
+.namabrand a{
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    text-decoration: none;
+    color: black;
+}
+.namabrand a:hover{
+    color: white;
+    transition: all .3s ease-in-out;
+}
+
+.bantuan{
+    margin-top: 50px;
+}
+.bantuan img{
+    margin-top: 10px;
+    width: 15px;
+    height: 15px;
+}
+.bantuan a{
+    text-decoration: none;
+    color: black;
+}
+.bantuan a:hover{
+    color: white;
+    transition: all .3s ease-in-out;
+}
+.bantuan p{
+    margin-left: 10px;
+    display: inline-flex;
+}
+/* copyright */
+.copyright{
+    text-align: center;
+    padding: 10px;
+    background-color: #333;
+    color: white;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+/* Responsif */
+/* Tampilan Desktop */
+@media (min-width: 769px) {
+    .nav-menu {
+        display: flex; /* Menu horizontal */
+        flex-direction: row;
+    }
+
+    .nav-menu-toggle {
+        display: none; /* Sembunyikan tombol burger */
+    }
+}
+
+/* Tampilan Mobile */
+@media (max-width: 768px) {
+    .wrapper {
+        flex-direction: column;
+        align-items: flex-start;
+        height: auto;
+        padding: 10px;
+    }
+
+    .nav-menu-toggle {
+        margin-top: 6px;
+        display: block;
+        cursor: pointer;
+    }
+
+    .nav-menu {
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+        width: 100%;
+        background-color: rgba(204, 0, 255, 0.8);
+        border-radius: 5px;
+        margin-top: 10px;
+        box-shadow: 0 4px 8px rgba(85, 8, 104, 0.535);
+    }
+
+    .nav-menu.active {
+        display: flex;
+    }
+
+    .nav-menu li {
+        text-align: left;
+        padding: 10px 20px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    }
+
+    .nav-menu li:last-child {
+        border-bottom: none;
+    }
+
+    .nav-menu-toggle {
+        display: block;
+        cursor: pointer;
+    }
+
+    /* Footer responsif */
+    .footer {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        height: 100%;
+        text-align: center;
+        box-sizing: border-box;
+    }
+
+    .logo {
+        margin: 20px auto;
+        width: 100%; 
+        text-align: center;
+    }
+
+    .namabrand {
+        margin: 20px 20px;
+        width: auto;
+        text-align: center;
+    }
+
+    .bantuan {
+        margin: 20px auto;
+        text-align: center;
+    }
+
+    .bantuan p {
+        margin-left: 0;
+        display: block;
+    }
+
+    /* copyright */
+    .copyright{
+        text-align: center;
+        box-sizing: border-box;
+        padding: 10px;
+        bottom: 0;
+        width: 100%;
+    }
+}

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/kontak.css">
+    <title>Kontak Kami</title>
+</head>
+ <body>
+<!-- Navigation -->
+<header>
+    <div class="nav-container">
+        <nav class="wrapper">
+            <div class="nav-brand">
+                <a href="javascript:void(0);" class="nav-menu-toggle">
+                    <img src="../foto/burger-bar.png" alt="Menu" style="width: 30px; height: 30px;">
+                </a>
+                <h1><a href="#">Buket Claudia</a></h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="after_login.html">Home</a></li>
+                <li><a href="tentang.html">Tentang</a></li>
+                <li><a href="product.html">Produk</a></li>
+                <li><a href="../php/profile.php"><img src="../foto/user.png" alt="User"></a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+
+<!-- Isi -->
+    <section class="lokasi">
+        <div class="map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3966.549892803485!2d106.68684477499009!3d-6.190929793796669!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zNsKwMTEnMjcuNCJTIDEwNsKwNDEnMjEuOSJF!5e0!3m2!1sid!2sid!4v1736759673176!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <h1>Buket Claudia</h1>
+        <p>
+            Buket Claudia merupakan salah satu toko buket favorit yang ada sejak awal berdiri. Dengan menggunakan bahan-bahan yang berkualitas, menjadikan hasil dari buket yang berkualitas juga. Koleksi bahan disimpan dengan baik dan diteliti, sebelum diterapkan ke produk-produk Buket Claudia agar hasilnya berkualitas dan sempurna.
+        </p>
+        <div class="info">
+            <div class="address">
+                <img src="../foto/map.png" alt=""> <p> </p> Jl. KH. Amsir gang Ahmad Dahlan RT.02/RW.04 No 19 Kelurahan Kenanga, Cipondoh, Kota Tangerang, Banten 15146</p>
+            </div>
+            <div class="contact">
+                <a href="https://www.instagram.com/buket_claudia" target="_blank">
+                    <img src="../foto/instagram.png" alt=""> <p>buket_claudia</p> </a> <br>
+                <a href="https://wa.me/62882003576381" target="_blank">
+                    <img src="../foto/whatsapp.png" alt=""> <p>0882003576381</p> </a> <br>
+                <a href="https://www.tiktok.com/@buketclaudia" target="_blank">
+                    <img src="../foto/tik-tok.png" alt=""> <p>Buket Claudia</p> </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer">
+            <div class="logo">
+                <h1> <a href="">Buket Claudia</a></h1> <br>
+                <p>Sebagai toko buket terfavorit. Buket Claudia selalu berusaha menjaga konsistensi produk dan layanan berkualitas setiap harinya.</p>
+            </div>
+            <div class="namabrand">
+                <h2> <b>Buket Claudia</b></h2>
+               <a href="tentang.html">Tentang</a>
+                <a href="kontak.html">Kontak Kami</a>
+            </div>
+            <div class="bantuan">
+                <h2> <b> Ikuti Kami </b></h2>
+                <a href="https://www.instagram.com/buket_claudia" target="_blank">
+                    <img src="../foto/instagram.png" alt=""> <p>buket_claudia</p> </a> <br>
+                <a href="https://wa.me/62882003576381" target="_blank">
+                    <img src="../foto/whatsapp.png" alt=""> <p>0882003576381</p> </a> <br>
+                <a href="https://www.tiktok.com/@buketclaudia" target="_blank">
+                    <img src="../foto/tik-tok.png" alt=""> <p>Buket Claudia</p> </a>   
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Copyright &copy; 2024 Buket Claudia. All rights reserved.</p>
+        </div>
+    </footer>  
+    </body>
+<!-- Script JavaScript -->
+<script>
+    // Fungsi untuk toggle menu
+    document.addEventListener('DOMContentLoaded', () => {
+    const burgerMenu = document.querySelector('.nav-menu');
+    const burgerButton = document.querySelector('.nav-menu-toggle');
+
+    burgerButton.onclick = (e) => {
+        burgerMenu.classList.toggle('active');
+        e.preventDefault(); 
+    };
+
+    // Klik di luar elemen untuk menutup menu
+    document.addEventListener('click', (e) => {
+
+    // Jika klik bukan pada tombol burger dan bukan pada menu, hilangkan class active
+        if (!burgerButton.contains(e.target) && !burgerMenu.contains(e.target)) {
+            burgerMenu.classList.remove('active');
+        }
+    });
+});
+</script>
+</html>

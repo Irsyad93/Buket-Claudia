@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/after_login.css">
+    <title>Buket Claudia</title>
+</head>
+<body>
+    <!-- Navigation -->
+    <header>
+        <div class="nav-container">
+            <nav class="wrapper">
+                <div class="nav-brand">
+                    <a href="javascript:void(0);" class="nav-menu-toggle">
+                        <img src="../foto/burger-bar.png" alt="Menu" style="width: 30px; height: 30px;">
+                    </a>
+                    <h1><a href="#">Buket Claudia</a></h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="tentang.html">Tentang</a></li>
+                    <li><a href="product.html">Produk</a></li>
+                    <li><a href="../php/profile.php"><img src="../foto/user.png" alt="User"></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Isi -->
+    <div class="ftoberanda">
+        <div class="wrap">
+            <img src="../foto/gambar1.png" alt="">
+            <img src="../foto/gambar2.png" alt="">
+            <img src="../foto/gambar3.png" alt="">
+            <img src="../foto/gambar4.png" alt="">
+        </div>
+    </div>
+
+    <!-- Produk -->
+<main>
+    <!-- Best seller -->
+    <h1 class="best">Best <span> Seller</span></h1>
+    <div class="best-container">
+        <div class="best-item">
+            <img src="../foto/buket1.jpg" alt="">
+            <h2>Buket Kupu-kupu</h2>
+        </div>
+        <div class="best-item">
+            <img src="../foto/buket2.jpg" alt="">
+            <h2>Buket Boneka + Bunga Pink</h2>
+        </div>
+        <div class="best-item">
+            <img src="../foto/buket3.jpg" alt="">
+            <h2>Buket Boneka + Uang 20k</h2>
+        </div>
+    </div>
+
+<!-- Preview product -->
+    <h1 class="preview">Preview <span> Product</span></h1>
+    <div class="product-container">
+        <div class="product-item">
+            <img src="../foto/b1.png" alt="">
+            <h2>Buket Boneka + Uang 10k</h2>
+        </div>
+        <div class="product-item">
+            <img src="../foto/buket5.jpg" alt="">
+            <h2>Buket Wisuda Boneka + Jajan + Uang 10k</h2>
+        </div>
+        <div class="product-item">
+            <img src="../foto/buket2.jpg" alt="">
+            <h2>Buket Boneka Pink</h2>
+        </div>
+        <div class="product-item">
+            <img src="../foto/b2.png" alt="">
+            <h2>Buket Bunga Kecil</h2>
+        </div>
+    </div>
+</main>
+
+       <!-- Footer -->
+       <footer>
+        <div class="footer">
+            <div class="logo">
+                <h1> <a href="">Buket Claudia</a></h1> <br>
+                <p>Sebagai toko buket terfavorit. Buket Claudia selalu berusaha menjaga konsistensi produk dan layanan berkualitas setiap harinya.</p>
+            </div>
+            <div class="namabrand">
+                <h2> <b>Buket Claudia</b></h2>
+               <a href="tentang.html">Tentang</a>
+                <a href="kontak.html">Kontak Kami</a>
+            </div>
+            <div class="bantuan">
+                <h2> <b> Ikuti Kami </b></h2>
+                <a href="https://www.instagram.com/buket_claudia" target="_blank">
+                    <img src="../foto/instagram.png" alt=""> <p>buket_claudia</p> </a> <br>
+                <a href="https://wa.me/62882003576381" target="_blank">
+                    <img src="../foto/whatsapp.png" alt=""> <p>0882003576381</p> </a> <br>
+                <a href="https://www.tiktok.com/@buketclaudia" target="_blank">
+                    <img src="../foto/tik-tok.png" alt=""> <p>Buket Claudia</p> </a>   
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Copyright &copy; 2024 Buket Claudia. All rights reserved.</p>
+        </div>
+    </footer>  
+    </body>
+<!-- Script JavaScript -->
+<script>
+    // Fungsi untuk toggle menu
+document.addEventListener('DOMContentLoaded', () => {
+    const burgerMenu = document.querySelector('.nav-menu');
+    const burgerButton = document.querySelector('.nav-menu-toggle');
+
+    burgerButton.onclick = (e) => {
+        burgerMenu.classList.toggle('active');
+        e.preventDefault(); 
+    };
+
+    // Klik di luar elemen untuk menutup menu
+    document.addEventListener('click', (e) => {
+
+    // Jika klik bukan pada tombol burger dan bukan pada menu, hilangkan class active
+        if (!burgerButton.contains(e.target) && !burgerMenu.contains(e.target)) {
+            burgerMenu.classList.remove('active');
+        }
+    });
+});
+</script>
+</html>
